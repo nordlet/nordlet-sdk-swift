@@ -4,6 +4,7 @@ public struct InvoicesPeppolXmlSalesResponse: Codable, Hashable, Sendable {
     public let fileName: String
     public let contentType: String
     public let data: String
+    public let sha256: String
     public let senderId: String
     public let receiverId: String
     /// Additional properties that are not explicitly defined in the schema
@@ -13,6 +14,7 @@ public struct InvoicesPeppolXmlSalesResponse: Codable, Hashable, Sendable {
         fileName: String,
         contentType: String,
         data: String,
+        sha256: String,
         senderId: String,
         receiverId: String,
         additionalProperties: [String: JSONValue] = .init()
@@ -20,6 +22,7 @@ public struct InvoicesPeppolXmlSalesResponse: Codable, Hashable, Sendable {
         self.fileName = fileName
         self.contentType = contentType
         self.data = data
+        self.sha256 = sha256
         self.senderId = senderId
         self.receiverId = receiverId
         self.additionalProperties = additionalProperties
@@ -30,6 +33,7 @@ public struct InvoicesPeppolXmlSalesResponse: Codable, Hashable, Sendable {
         self.fileName = try container.decode(String.self, forKey: .fileName)
         self.contentType = try container.decode(String.self, forKey: .contentType)
         self.data = try container.decode(String.self, forKey: .data)
+        self.sha256 = try container.decode(String.self, forKey: .sha256)
         self.senderId = try container.decode(String.self, forKey: .senderId)
         self.receiverId = try container.decode(String.self, forKey: .receiverId)
         self.additionalProperties = try decoder.decodeAdditionalProperties(using: CodingKeys.self)
@@ -41,6 +45,7 @@ public struct InvoicesPeppolXmlSalesResponse: Codable, Hashable, Sendable {
         try container.encode(self.fileName, forKey: .fileName)
         try container.encode(self.contentType, forKey: .contentType)
         try container.encode(self.data, forKey: .data)
+        try container.encode(self.sha256, forKey: .sha256)
         try container.encode(self.senderId, forKey: .senderId)
         try container.encode(self.receiverId, forKey: .receiverId)
     }
@@ -50,6 +55,7 @@ public struct InvoicesPeppolXmlSalesResponse: Codable, Hashable, Sendable {
         case fileName
         case contentType
         case data
+        case sha256
         case senderId
         case receiverId
     }

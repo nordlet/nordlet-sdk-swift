@@ -2023,6 +2023,7 @@ import Api
                   "fileName": "fileName",
                   "contentType": "contentType",
                   "data": "data",
+                  "sha256": "sha256",
                   "senderId": "senderId",
                   "receiverId": "receiverId"
                 }
@@ -2038,6 +2039,7 @@ import Api
             fileName: "fileName",
             contentType: "contentType",
             data: "data",
+            sha256: "sha256",
             senderId: "senderId",
             receiverId: "receiverId"
         )
@@ -2057,6 +2059,7 @@ import Api
                   "fileName": "fileName",
                   "contentType": "contentType",
                   "data": "data",
+                  "sha256": "sha256",
                   "senderId": "senderId",
                   "receiverId": "receiverId"
                 }
@@ -2072,6 +2075,7 @@ import Api
             fileName: "fileName",
             contentType: "contentType",
             data: "data",
+            sha256: "sha256",
             senderId: "senderId",
             receiverId: "receiverId"
         )
