@@ -4,6 +4,7 @@ import Foundation
 public enum SubscriptionsUpdateWebhooksRequestEventsItem: String, Codable, Hashable, CaseIterable, Sendable {
     case agreementInvoiceGenerated = "agreement.invoice_generated"
     case bankFeedSynced = "bank_feed.synced"
+    case documentCaptureKsefReceived = "document_capture.ksef_received"
     case documentCapturePeppolReceived = "document_capture.peppol_received"
     case filingFailed = "filing.failed"
     case filingRejected = "filing.rejected"
@@ -32,6 +33,9 @@ public enum SubscriptionsUpdateWebhooksRequestEventsItem: String, Codable, Hasha
     case reportFailed = "report.failed"
     case revenueRecognitionModified = "revenue_recognition.modified"
     case revenueRecognitionPosted = "revenue_recognition.posted"
+    case saleInvoiceEinvoiceAccepted = "sale_invoice.einvoice_accepted"
+    case saleInvoiceEinvoiceFailed = "sale_invoice.einvoice_failed"
+    case saleInvoiceEinvoiceRejected = "sale_invoice.einvoice_rejected"
     case saleInvoiceEinvoiceSent = "sale_invoice.einvoice_sent"
     case saleInvoiceIssued = "sale_invoice.issued"
     case saleInvoicePaid = "sale_invoice.paid"

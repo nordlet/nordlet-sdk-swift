@@ -36,6 +36,7 @@ public struct ItemsCreateCatalogResponse: Codable, Hashable, Sendable {
     public let isFreePrice: Bool
     public let externalId: Nullable<String>
     public let isReturnable: Bool
+    public let plAnnex15: Bool
     public let commentRequired: Bool
     public let priceFrom: Nullable<String>
     public let priceTo: Nullable<String>
@@ -93,6 +94,7 @@ public struct ItemsCreateCatalogResponse: Codable, Hashable, Sendable {
         isFreePrice: Bool,
         externalId: Nullable<String>,
         isReturnable: Bool,
+        plAnnex15: Bool,
         commentRequired: Bool,
         priceFrom: Nullable<String>,
         priceTo: Nullable<String>,
@@ -148,6 +150,7 @@ public struct ItemsCreateCatalogResponse: Codable, Hashable, Sendable {
         self.isFreePrice = isFreePrice
         self.externalId = externalId
         self.isReturnable = isReturnable
+        self.plAnnex15 = plAnnex15
         self.commentRequired = commentRequired
         self.priceFrom = priceFrom
         self.priceTo = priceTo
@@ -206,6 +209,7 @@ public struct ItemsCreateCatalogResponse: Codable, Hashable, Sendable {
         self.isFreePrice = try container.decode(Bool.self, forKey: .isFreePrice)
         self.externalId = try container.decode(Nullable<String>.self, forKey: .externalId)
         self.isReturnable = try container.decode(Bool.self, forKey: .isReturnable)
+        self.plAnnex15 = try container.decode(Bool.self, forKey: .plAnnex15)
         self.commentRequired = try container.decode(Bool.self, forKey: .commentRequired)
         self.priceFrom = try container.decode(Nullable<String>.self, forKey: .priceFrom)
         self.priceTo = try container.decode(Nullable<String>.self, forKey: .priceTo)
@@ -265,6 +269,7 @@ public struct ItemsCreateCatalogResponse: Codable, Hashable, Sendable {
         try container.encode(self.isFreePrice, forKey: .isFreePrice)
         try container.encode(self.externalId, forKey: .externalId)
         try container.encode(self.isReturnable, forKey: .isReturnable)
+        try container.encode(self.plAnnex15, forKey: .plAnnex15)
         try container.encode(self.commentRequired, forKey: .commentRequired)
         try container.encode(self.priceFrom, forKey: .priceFrom)
         try container.encode(self.priceTo, forKey: .priceTo)
@@ -322,6 +327,7 @@ public struct ItemsCreateCatalogResponse: Codable, Hashable, Sendable {
         case isFreePrice
         case externalId
         case isReturnable
+        case plAnnex15
         case commentRequired
         case priceFrom
         case priceTo

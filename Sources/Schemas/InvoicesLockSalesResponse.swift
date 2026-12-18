@@ -47,6 +47,8 @@ public struct InvoicesLockSalesResponse: Codable, Hashable, Sendable {
     public let seriesLabel: Nullable<String>
     public let discountPercent: String
     public let orderNumber: Nullable<String>
+    /// The order or contract an advance invoice is paid for: each line with the name of the goods or services, its net value and VAT, and the VAT type or rate, in the currency of the advance invoice. The Polish KSeF FA(3) file of an advance invoice writes it as the Zamowienie element (VAT Act art. 106f ust. 1 pkt 4). Only on an advance invoice (422).
+    public let advanceOrder: Nullable<InvoicesLockSalesResponseAdvanceOrder>
     public let issuedByName: Nullable<String>
     public let issuedByTitle: Nullable<String>
     public let receivedByName: Nullable<String>
@@ -126,6 +128,7 @@ public struct InvoicesLockSalesResponse: Codable, Hashable, Sendable {
         seriesLabel: Nullable<String>,
         discountPercent: String,
         orderNumber: Nullable<String>,
+        advanceOrder: Nullable<InvoicesLockSalesResponseAdvanceOrder>,
         issuedByName: Nullable<String>,
         issuedByTitle: Nullable<String>,
         receivedByName: Nullable<String>,
@@ -202,6 +205,7 @@ public struct InvoicesLockSalesResponse: Codable, Hashable, Sendable {
         self.seriesLabel = seriesLabel
         self.discountPercent = discountPercent
         self.orderNumber = orderNumber
+        self.advanceOrder = advanceOrder
         self.issuedByName = issuedByName
         self.issuedByTitle = issuedByTitle
         self.receivedByName = receivedByName
@@ -281,6 +285,7 @@ public struct InvoicesLockSalesResponse: Codable, Hashable, Sendable {
         self.seriesLabel = try container.decode(Nullable<String>.self, forKey: .seriesLabel)
         self.discountPercent = try container.decode(String.self, forKey: .discountPercent)
         self.orderNumber = try container.decode(Nullable<String>.self, forKey: .orderNumber)
+        self.advanceOrder = try container.decode(Nullable<InvoicesLockSalesResponseAdvanceOrder>.self, forKey: .advanceOrder)
         self.issuedByName = try container.decode(Nullable<String>.self, forKey: .issuedByName)
         self.issuedByTitle = try container.decode(Nullable<String>.self, forKey: .issuedByTitle)
         self.receivedByName = try container.decode(Nullable<String>.self, forKey: .receivedByName)
@@ -361,6 +366,7 @@ public struct InvoicesLockSalesResponse: Codable, Hashable, Sendable {
         try container.encode(self.seriesLabel, forKey: .seriesLabel)
         try container.encode(self.discountPercent, forKey: .discountPercent)
         try container.encode(self.orderNumber, forKey: .orderNumber)
+        try container.encode(self.advanceOrder, forKey: .advanceOrder)
         try container.encode(self.issuedByName, forKey: .issuedByName)
         try container.encode(self.issuedByTitle, forKey: .issuedByTitle)
         try container.encode(self.receivedByName, forKey: .receivedByName)
@@ -439,6 +445,7 @@ public struct InvoicesLockSalesResponse: Codable, Hashable, Sendable {
         case seriesLabel
         case discountPercent
         case orderNumber
+        case advanceOrder
         case issuedByName
         case issuedByTitle
         case receivedByName

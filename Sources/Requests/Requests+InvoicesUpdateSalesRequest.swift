@@ -32,6 +32,8 @@ extension Requests {
         /// The US state the sales tax is collected for, as an ISO 3166-2 code such as `US-CA`
         public let salesTaxJurisdiction: Nullable<String>?
         public let deliveryAddress: Nullable<InvoicesUpdateSalesRequestDeliveryAddress>?
+        /// The order or contract an advance invoice is paid for: each line with the name of the goods or services, its net value and VAT, and the VAT type or rate, in the currency of the advance invoice. The Polish KSeF FA(3) file of an advance invoice writes it as the Zamowienie element (VAT Act art. 106f ust. 1 pkt 4). Only on an advance invoice (422).
+        public let advanceOrder: Nullable<InvoicesUpdateSalesRequestAdvanceOrder>?
         public let lines: [InvoicesUpdateSalesRequestLinesItem]?
         /// Additional properties that are not explicitly defined in the schema
         public let additionalProperties: [String: JSONValue]
@@ -66,6 +68,7 @@ extension Requests {
             salesTaxPercent: Nullable<String>? = nil,
             salesTaxJurisdiction: Nullable<String>? = nil,
             deliveryAddress: Nullable<InvoicesUpdateSalesRequestDeliveryAddress>? = nil,
+            advanceOrder: Nullable<InvoicesUpdateSalesRequestAdvanceOrder>? = nil,
             lines: [InvoicesUpdateSalesRequestLinesItem]? = nil,
             additionalProperties: [String: JSONValue] = .init()
         ) {
@@ -98,6 +101,7 @@ extension Requests {
             self.salesTaxPercent = salesTaxPercent
             self.salesTaxJurisdiction = salesTaxJurisdiction
             self.deliveryAddress = deliveryAddress
+            self.advanceOrder = advanceOrder
             self.lines = lines
             self.additionalProperties = additionalProperties
         }
@@ -133,6 +137,7 @@ extension Requests {
             self.salesTaxPercent = try container.decodeNullableIfPresent(String.self, forKey: .salesTaxPercent)
             self.salesTaxJurisdiction = try container.decodeNullableIfPresent(String.self, forKey: .salesTaxJurisdiction)
             self.deliveryAddress = try container.decodeNullableIfPresent(InvoicesUpdateSalesRequestDeliveryAddress.self, forKey: .deliveryAddress)
+            self.advanceOrder = try container.decodeNullableIfPresent(InvoicesUpdateSalesRequestAdvanceOrder.self, forKey: .advanceOrder)
             self.lines = try container.decodeIfPresent([InvoicesUpdateSalesRequestLinesItem].self, forKey: .lines)
             self.additionalProperties = try decoder.decodeAdditionalProperties(using: CodingKeys.self)
         }
@@ -169,6 +174,7 @@ extension Requests {
             try container.encodeNullableIfPresent(self.salesTaxPercent, forKey: .salesTaxPercent)
             try container.encodeNullableIfPresent(self.salesTaxJurisdiction, forKey: .salesTaxJurisdiction)
             try container.encodeNullableIfPresent(self.deliveryAddress, forKey: .deliveryAddress)
+            try container.encodeNullableIfPresent(self.advanceOrder, forKey: .advanceOrder)
             try container.encodeIfPresent(self.lines, forKey: .lines)
         }
 
@@ -203,6 +209,7 @@ extension Requests {
             case salesTaxPercent
             case salesTaxJurisdiction
             case deliveryAddress
+            case advanceOrder
             case lines
         }
     }

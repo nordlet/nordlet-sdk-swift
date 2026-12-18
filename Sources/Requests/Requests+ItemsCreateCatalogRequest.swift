@@ -37,6 +37,8 @@ extension Requests {
         public let isFreePrice: Bool?
         public let externalId: String?
         public let isReturnable: Bool?
+        /// True for goods or services listed in Annex 15 to the Polish VAT Act; a sale invoice line of the item is marked P_12_Zal_15 in the KSeF FA(3) file and counts for the split payment mark (P_18A)
+        public let plAnnex15: Bool?
         public let commentRequired: Bool?
         public let priceFrom: CalendarDate?
         public let priceTo: CalendarDate?
@@ -90,6 +92,7 @@ extension Requests {
             isFreePrice: Bool? = nil,
             externalId: String? = nil,
             isReturnable: Bool? = nil,
+            plAnnex15: Bool? = nil,
             commentRequired: Bool? = nil,
             priceFrom: CalendarDate? = nil,
             priceTo: CalendarDate? = nil,
@@ -141,6 +144,7 @@ extension Requests {
             self.isFreePrice = isFreePrice
             self.externalId = externalId
             self.isReturnable = isReturnable
+            self.plAnnex15 = plAnnex15
             self.commentRequired = commentRequired
             self.priceFrom = priceFrom
             self.priceTo = priceTo
@@ -195,6 +199,7 @@ extension Requests {
             self.isFreePrice = try container.decodeIfPresent(Bool.self, forKey: .isFreePrice)
             self.externalId = try container.decodeIfPresent(String.self, forKey: .externalId)
             self.isReturnable = try container.decodeIfPresent(Bool.self, forKey: .isReturnable)
+            self.plAnnex15 = try container.decodeIfPresent(Bool.self, forKey: .plAnnex15)
             self.commentRequired = try container.decodeIfPresent(Bool.self, forKey: .commentRequired)
             self.priceFrom = try container.decodeIfPresent(CalendarDate.self, forKey: .priceFrom)
             self.priceTo = try container.decodeIfPresent(CalendarDate.self, forKey: .priceTo)
@@ -250,6 +255,7 @@ extension Requests {
             try container.encodeIfPresent(self.isFreePrice, forKey: .isFreePrice)
             try container.encodeIfPresent(self.externalId, forKey: .externalId)
             try container.encodeIfPresent(self.isReturnable, forKey: .isReturnable)
+            try container.encodeIfPresent(self.plAnnex15, forKey: .plAnnex15)
             try container.encodeIfPresent(self.commentRequired, forKey: .commentRequired)
             try container.encodeIfPresent(self.priceFrom, forKey: .priceFrom)
             try container.encodeIfPresent(self.priceTo, forKey: .priceTo)
@@ -303,6 +309,7 @@ extension Requests {
             case isFreePrice
             case externalId
             case isReturnable
+            case plAnnex15
             case commentRequired
             case priceFrom
             case priceTo

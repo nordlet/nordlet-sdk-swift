@@ -5847,6 +5847,74 @@ import Api
         try #require(response == expectedResponse)
     }
 
+    @Test func plKsefReceivedSync1() async throws -> Void {
+        let stub = HTTPStub()
+        stub.setResponse(
+            body: Foundation.Data(
+                #"""
+                {
+                  "state": "started",
+                  "from": "from",
+                  "stored": 1000000,
+                  "linked": 1000000,
+                  "skipped": 1000000
+                }
+                """#.utf8
+            )
+        )
+        let client = ApiClient(
+            baseURL: "https://api.fern.com",
+            token: "<token>",
+            urlSession: stub.urlSession
+        )
+        let expectedResponse = PlKsefReceivedSyncDeclarationsResponse(
+            state: .started,
+            from: Nullable<String>.value("from"),
+            stored: 1000000,
+            linked: 1000000,
+            skipped: 1000000
+        )
+        let response = try await client.declarations.plKsefReceivedSync(
+            request: .init(),
+            requestOptions: RequestOptions(additionalHeaders: stub.headers)
+        )
+        try #require(response == expectedResponse)
+    }
+
+    @Test func plKsefReceivedSync2() async throws -> Void {
+        let stub = HTTPStub()
+        stub.setResponse(
+            body: Foundation.Data(
+                #"""
+                {
+                  "state": "started",
+                  "from": "from",
+                  "stored": 1000000,
+                  "linked": 1000000,
+                  "skipped": 1000000
+                }
+                """#.utf8
+            )
+        )
+        let client = ApiClient(
+            baseURL: "https://api.fern.com",
+            token: "<token>",
+            urlSession: stub.urlSession
+        )
+        let expectedResponse = PlKsefReceivedSyncDeclarationsResponse(
+            state: .started,
+            from: Nullable<String>.value("from"),
+            stored: 1000000,
+            linked: 1000000,
+            skipped: 1000000
+        )
+        let response = try await client.declarations.plKsefReceivedSync(
+            request: .init(),
+            requestOptions: RequestOptions(additionalHeaders: stub.headers)
+        )
+        try #require(response == expectedResponse)
+    }
+
     @Test func plKsefReceipt1() async throws -> Void {
         let stub = HTTPStub()
         stub.setResponse(

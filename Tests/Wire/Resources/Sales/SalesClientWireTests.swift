@@ -60,6 +60,18 @@ import Api
                   "seriesLabel": "seriesLabel",
                   "discountPercent": "discountPercent",
                   "orderNumber": "orderNumber",
+                  "advanceOrder": {
+                    "lines": [
+                      {
+                        "description": "description",
+                        "quantity": "121.0000",
+                        "unitPriceExclVat": "121.0000",
+                        "netAmount": "121.00",
+                        "vatAmount": "121.00",
+                        "vatRatePercent": "121.00"
+                      }
+                    ]
+                  },
                   "issuedByName": "issuedByName",
                   "issuedByTitle": "issuedByTitle",
                   "receivedByName": "receivedByName",
@@ -233,6 +245,18 @@ import Api
             seriesLabel: Nullable<String>.value("seriesLabel"),
             discountPercent: "discountPercent",
             orderNumber: Nullable<String>.value("orderNumber"),
+            advanceOrder: Nullable<InvoicesCreateSalesResponseAdvanceOrder>.value(InvoicesCreateSalesResponseAdvanceOrder(
+                lines: [
+                    InvoicesCreateSalesResponseAdvanceOrderLinesItem(
+                        description: "description",
+                        quantity: Optional("121.0000"),
+                        unitPriceExclVat: Optional("121.0000"),
+                        netAmount: "121.00",
+                        vatAmount: "121.00",
+                        vatRatePercent: Optional("121.00")
+                    )
+                ]
+            )),
             issuedByName: Nullable<String>.value("issuedByName"),
             issuedByTitle: Nullable<String>.value("issuedByTitle"),
             receivedByName: Nullable<String>.value("receivedByName"),
@@ -417,6 +441,30 @@ import Api
                   "seriesLabel": "seriesLabel",
                   "discountPercent": "discountPercent",
                   "orderNumber": "orderNumber",
+                  "advanceOrder": {
+                    "lines": [
+                      {
+                        "description": "x",
+                        "unit": "x",
+                        "quantity": "quantity",
+                        "unitPriceExclVat": "unitPriceExclVat",
+                        "netAmount": "netAmount",
+                        "vatAmount": "vatAmount",
+                        "vatClassifierCode": "x",
+                        "vatRatePercent": "vatRatePercent"
+                      },
+                      {
+                        "description": "x",
+                        "unit": "x",
+                        "quantity": "quantity",
+                        "unitPriceExclVat": "unitPriceExclVat",
+                        "netAmount": "netAmount",
+                        "vatAmount": "vatAmount",
+                        "vatClassifierCode": "x",
+                        "vatRatePercent": "vatRatePercent"
+                      }
+                    ]
+                  },
                   "issuedByName": "issuedByName",
                   "issuedByTitle": "issuedByTitle",
                   "receivedByName": "receivedByName",
@@ -645,6 +693,30 @@ import Api
             seriesLabel: Nullable<String>.value("seriesLabel"),
             discountPercent: "discountPercent",
             orderNumber: Nullable<String>.value("orderNumber"),
+            advanceOrder: Nullable<InvoicesCreateSalesResponseAdvanceOrder>.value(InvoicesCreateSalesResponseAdvanceOrder(
+                lines: [
+                    InvoicesCreateSalesResponseAdvanceOrderLinesItem(
+                        description: "x",
+                        unit: Optional("x"),
+                        quantity: Optional("quantity"),
+                        unitPriceExclVat: Optional("unitPriceExclVat"),
+                        netAmount: "netAmount",
+                        vatAmount: "vatAmount",
+                        vatClassifierCode: Optional("x"),
+                        vatRatePercent: Optional("vatRatePercent")
+                    ),
+                    InvoicesCreateSalesResponseAdvanceOrderLinesItem(
+                        description: "x",
+                        unit: Optional("x"),
+                        quantity: Optional("quantity"),
+                        unitPriceExclVat: Optional("unitPriceExclVat"),
+                        netAmount: "netAmount",
+                        vatAmount: "vatAmount",
+                        vatClassifierCode: Optional("x"),
+                        vatRatePercent: Optional("vatRatePercent")
+                    )
+                ]
+            )),
             issuedByName: Nullable<String>.value("issuedByName"),
             issuedByTitle: Nullable<String>.value("issuedByTitle"),
             receivedByName: Nullable<String>.value("receivedByName"),
@@ -887,6 +959,18 @@ import Api
                   "seriesLabel": "seriesLabel",
                   "discountPercent": "discountPercent",
                   "orderNumber": "orderNumber",
+                  "advanceOrder": {
+                    "lines": [
+                      {
+                        "description": "description",
+                        "quantity": "121.0000",
+                        "unitPriceExclVat": "121.0000",
+                        "netAmount": "121.00",
+                        "vatAmount": "121.00",
+                        "vatRatePercent": "121.00"
+                      }
+                    ]
+                  },
                   "issuedByName": "issuedByName",
                   "issuedByTitle": "issuedByTitle",
                   "receivedByName": "receivedByName",
@@ -1053,6 +1137,18 @@ import Api
             seriesLabel: Nullable<String>.value("seriesLabel"),
             discountPercent: "discountPercent",
             orderNumber: Nullable<String>.value("orderNumber"),
+            advanceOrder: Nullable<InvoicesGetSalesResponseAdvanceOrder>.value(InvoicesGetSalesResponseAdvanceOrder(
+                lines: [
+                    InvoicesGetSalesResponseAdvanceOrderLinesItem(
+                        description: "description",
+                        quantity: Optional("121.0000"),
+                        unitPriceExclVat: Optional("121.0000"),
+                        netAmount: "121.00",
+                        vatAmount: "121.00",
+                        vatRatePercent: Optional("121.00")
+                    )
+                ]
+            )),
             issuedByName: Nullable<String>.value("issuedByName"),
             issuedByTitle: Nullable<String>.value("issuedByTitle"),
             receivedByName: Nullable<String>.value("receivedByName"),
@@ -1223,6 +1319,30 @@ import Api
                   "seriesLabel": "seriesLabel",
                   "discountPercent": "discountPercent",
                   "orderNumber": "orderNumber",
+                  "advanceOrder": {
+                    "lines": [
+                      {
+                        "description": "x",
+                        "unit": "x",
+                        "quantity": "quantity",
+                        "unitPriceExclVat": "unitPriceExclVat",
+                        "netAmount": "netAmount",
+                        "vatAmount": "vatAmount",
+                        "vatClassifierCode": "x",
+                        "vatRatePercent": "vatRatePercent"
+                      },
+                      {
+                        "description": "x",
+                        "unit": "x",
+                        "quantity": "quantity",
+                        "unitPriceExclVat": "unitPriceExclVat",
+                        "netAmount": "netAmount",
+                        "vatAmount": "vatAmount",
+                        "vatClassifierCode": "x",
+                        "vatRatePercent": "vatRatePercent"
+                      }
+                    ]
+                  },
                   "issuedByName": "issuedByName",
                   "issuedByTitle": "issuedByTitle",
                   "receivedByName": "receivedByName",
@@ -1439,6 +1559,30 @@ import Api
             seriesLabel: Nullable<String>.value("seriesLabel"),
             discountPercent: "discountPercent",
             orderNumber: Nullable<String>.value("orderNumber"),
+            advanceOrder: Nullable<InvoicesGetSalesResponseAdvanceOrder>.value(InvoicesGetSalesResponseAdvanceOrder(
+                lines: [
+                    InvoicesGetSalesResponseAdvanceOrderLinesItem(
+                        description: "x",
+                        unit: Optional("x"),
+                        quantity: Optional("quantity"),
+                        unitPriceExclVat: Optional("unitPriceExclVat"),
+                        netAmount: "netAmount",
+                        vatAmount: "vatAmount",
+                        vatClassifierCode: Optional("x"),
+                        vatRatePercent: Optional("vatRatePercent")
+                    ),
+                    InvoicesGetSalesResponseAdvanceOrderLinesItem(
+                        description: "x",
+                        unit: Optional("x"),
+                        quantity: Optional("quantity"),
+                        unitPriceExclVat: Optional("unitPriceExclVat"),
+                        netAmount: "netAmount",
+                        vatAmount: "vatAmount",
+                        vatClassifierCode: Optional("x"),
+                        vatRatePercent: Optional("vatRatePercent")
+                    )
+                ]
+            )),
             issuedByName: Nullable<String>.value("issuedByName"),
             issuedByTitle: Nullable<String>.value("issuedByTitle"),
             receivedByName: Nullable<String>.value("receivedByName"),
@@ -2605,6 +2749,18 @@ import Api
                   "seriesLabel": "seriesLabel",
                   "discountPercent": "discountPercent",
                   "orderNumber": "orderNumber",
+                  "advanceOrder": {
+                    "lines": [
+                      {
+                        "description": "description",
+                        "quantity": "121.0000",
+                        "unitPriceExclVat": "121.0000",
+                        "netAmount": "121.00",
+                        "vatAmount": "121.00",
+                        "vatRatePercent": "121.00"
+                      }
+                    ]
+                  },
                   "issuedByName": "issuedByName",
                   "issuedByTitle": "issuedByTitle",
                   "receivedByName": "receivedByName",
@@ -2771,6 +2927,18 @@ import Api
             seriesLabel: Nullable<String>.value("seriesLabel"),
             discountPercent: "discountPercent",
             orderNumber: Nullable<String>.value("orderNumber"),
+            advanceOrder: Nullable<InvoicesUpdateSalesResponseAdvanceOrder>.value(InvoicesUpdateSalesResponseAdvanceOrder(
+                lines: [
+                    InvoicesUpdateSalesResponseAdvanceOrderLinesItem(
+                        description: "description",
+                        quantity: Optional("121.0000"),
+                        unitPriceExclVat: Optional("121.0000"),
+                        netAmount: "121.00",
+                        vatAmount: "121.00",
+                        vatRatePercent: Optional("121.00")
+                    )
+                ]
+            )),
             issuedByName: Nullable<String>.value("issuedByName"),
             issuedByTitle: Nullable<String>.value("issuedByTitle"),
             receivedByName: Nullable<String>.value("receivedByName"),
@@ -2941,6 +3109,30 @@ import Api
                   "seriesLabel": "seriesLabel",
                   "discountPercent": "discountPercent",
                   "orderNumber": "orderNumber",
+                  "advanceOrder": {
+                    "lines": [
+                      {
+                        "description": "x",
+                        "unit": "x",
+                        "quantity": "quantity",
+                        "unitPriceExclVat": "unitPriceExclVat",
+                        "netAmount": "netAmount",
+                        "vatAmount": "vatAmount",
+                        "vatClassifierCode": "x",
+                        "vatRatePercent": "vatRatePercent"
+                      },
+                      {
+                        "description": "x",
+                        "unit": "x",
+                        "quantity": "quantity",
+                        "unitPriceExclVat": "unitPriceExclVat",
+                        "netAmount": "netAmount",
+                        "vatAmount": "vatAmount",
+                        "vatClassifierCode": "x",
+                        "vatRatePercent": "vatRatePercent"
+                      }
+                    ]
+                  },
                   "issuedByName": "issuedByName",
                   "issuedByTitle": "issuedByTitle",
                   "receivedByName": "receivedByName",
@@ -3157,6 +3349,30 @@ import Api
             seriesLabel: Nullable<String>.value("seriesLabel"),
             discountPercent: "discountPercent",
             orderNumber: Nullable<String>.value("orderNumber"),
+            advanceOrder: Nullable<InvoicesUpdateSalesResponseAdvanceOrder>.value(InvoicesUpdateSalesResponseAdvanceOrder(
+                lines: [
+                    InvoicesUpdateSalesResponseAdvanceOrderLinesItem(
+                        description: "x",
+                        unit: Optional("x"),
+                        quantity: Optional("quantity"),
+                        unitPriceExclVat: Optional("unitPriceExclVat"),
+                        netAmount: "netAmount",
+                        vatAmount: "vatAmount",
+                        vatClassifierCode: Optional("x"),
+                        vatRatePercent: Optional("vatRatePercent")
+                    ),
+                    InvoicesUpdateSalesResponseAdvanceOrderLinesItem(
+                        description: "x",
+                        unit: Optional("x"),
+                        quantity: Optional("quantity"),
+                        unitPriceExclVat: Optional("unitPriceExclVat"),
+                        netAmount: "netAmount",
+                        vatAmount: "vatAmount",
+                        vatClassifierCode: Optional("x"),
+                        vatRatePercent: Optional("vatRatePercent")
+                    )
+                ]
+            )),
             issuedByName: Nullable<String>.value("issuedByName"),
             issuedByTitle: Nullable<String>.value("issuedByTitle"),
             receivedByName: Nullable<String>.value("receivedByName"),
@@ -3429,6 +3645,18 @@ import Api
                   "seriesLabel": "seriesLabel",
                   "discountPercent": "discountPercent",
                   "orderNumber": "orderNumber",
+                  "advanceOrder": {
+                    "lines": [
+                      {
+                        "description": "description",
+                        "quantity": "121.0000",
+                        "unitPriceExclVat": "121.0000",
+                        "netAmount": "121.00",
+                        "vatAmount": "121.00",
+                        "vatRatePercent": "121.00"
+                      }
+                    ]
+                  },
                   "issuedByName": "issuedByName",
                   "issuedByTitle": "issuedByTitle",
                   "receivedByName": "receivedByName",
@@ -3602,6 +3830,18 @@ import Api
             seriesLabel: Nullable<String>.value("seriesLabel"),
             discountPercent: "discountPercent",
             orderNumber: Nullable<String>.value("orderNumber"),
+            advanceOrder: Nullable<InvoicesIssueSalesResponseAdvanceOrder>.value(InvoicesIssueSalesResponseAdvanceOrder(
+                lines: [
+                    InvoicesIssueSalesResponseAdvanceOrderLinesItem(
+                        description: "description",
+                        quantity: Optional("121.0000"),
+                        unitPriceExclVat: Optional("121.0000"),
+                        netAmount: "121.00",
+                        vatAmount: "121.00",
+                        vatRatePercent: Optional("121.00")
+                    )
+                ]
+            )),
             issuedByName: Nullable<String>.value("issuedByName"),
             issuedByTitle: Nullable<String>.value("issuedByTitle"),
             receivedByName: Nullable<String>.value("receivedByName"),
@@ -3779,6 +4019,30 @@ import Api
                   "seriesLabel": "seriesLabel",
                   "discountPercent": "discountPercent",
                   "orderNumber": "orderNumber",
+                  "advanceOrder": {
+                    "lines": [
+                      {
+                        "description": "x",
+                        "unit": "x",
+                        "quantity": "quantity",
+                        "unitPriceExclVat": "unitPriceExclVat",
+                        "netAmount": "netAmount",
+                        "vatAmount": "vatAmount",
+                        "vatClassifierCode": "x",
+                        "vatRatePercent": "vatRatePercent"
+                      },
+                      {
+                        "description": "x",
+                        "unit": "x",
+                        "quantity": "quantity",
+                        "unitPriceExclVat": "unitPriceExclVat",
+                        "netAmount": "netAmount",
+                        "vatAmount": "vatAmount",
+                        "vatClassifierCode": "x",
+                        "vatRatePercent": "vatRatePercent"
+                      }
+                    ]
+                  },
                   "issuedByName": "issuedByName",
                   "issuedByTitle": "issuedByTitle",
                   "receivedByName": "receivedByName",
@@ -4007,6 +4271,30 @@ import Api
             seriesLabel: Nullable<String>.value("seriesLabel"),
             discountPercent: "discountPercent",
             orderNumber: Nullable<String>.value("orderNumber"),
+            advanceOrder: Nullable<InvoicesIssueSalesResponseAdvanceOrder>.value(InvoicesIssueSalesResponseAdvanceOrder(
+                lines: [
+                    InvoicesIssueSalesResponseAdvanceOrderLinesItem(
+                        description: "x",
+                        unit: Optional("x"),
+                        quantity: Optional("quantity"),
+                        unitPriceExclVat: Optional("unitPriceExclVat"),
+                        netAmount: "netAmount",
+                        vatAmount: "vatAmount",
+                        vatClassifierCode: Optional("x"),
+                        vatRatePercent: Optional("vatRatePercent")
+                    ),
+                    InvoicesIssueSalesResponseAdvanceOrderLinesItem(
+                        description: "x",
+                        unit: Optional("x"),
+                        quantity: Optional("quantity"),
+                        unitPriceExclVat: Optional("unitPriceExclVat"),
+                        netAmount: "netAmount",
+                        vatAmount: "vatAmount",
+                        vatClassifierCode: Optional("x"),
+                        vatRatePercent: Optional("vatRatePercent")
+                    )
+                ]
+            )),
             issuedByName: Nullable<String>.value("issuedByName"),
             issuedByTitle: Nullable<String>.value("issuedByTitle"),
             receivedByName: Nullable<String>.value("receivedByName"),
@@ -4239,6 +4527,18 @@ import Api
                   "seriesLabel": "seriesLabel",
                   "discountPercent": "discountPercent",
                   "orderNumber": "orderNumber",
+                  "advanceOrder": {
+                    "lines": [
+                      {
+                        "description": "description",
+                        "quantity": "121.0000",
+                        "unitPriceExclVat": "121.0000",
+                        "netAmount": "121.00",
+                        "vatAmount": "121.00",
+                        "vatRatePercent": "121.00"
+                      }
+                    ]
+                  },
                   "issuedByName": "issuedByName",
                   "issuedByTitle": "issuedByTitle",
                   "receivedByName": "receivedByName",
@@ -4405,6 +4705,18 @@ import Api
             seriesLabel: Nullable<String>.value("seriesLabel"),
             discountPercent: "discountPercent",
             orderNumber: Nullable<String>.value("orderNumber"),
+            advanceOrder: Nullable<InvoicesReverseSalesResponseAdvanceOrder>.value(InvoicesReverseSalesResponseAdvanceOrder(
+                lines: [
+                    InvoicesReverseSalesResponseAdvanceOrderLinesItem(
+                        description: "description",
+                        quantity: Optional("121.0000"),
+                        unitPriceExclVat: Optional("121.0000"),
+                        netAmount: "121.00",
+                        vatAmount: "121.00",
+                        vatRatePercent: Optional("121.00")
+                    )
+                ]
+            )),
             issuedByName: Nullable<String>.value("issuedByName"),
             issuedByTitle: Nullable<String>.value("issuedByTitle"),
             receivedByName: Nullable<String>.value("receivedByName"),
@@ -4578,6 +4890,30 @@ import Api
                   "seriesLabel": "seriesLabel",
                   "discountPercent": "discountPercent",
                   "orderNumber": "orderNumber",
+                  "advanceOrder": {
+                    "lines": [
+                      {
+                        "description": "x",
+                        "unit": "x",
+                        "quantity": "quantity",
+                        "unitPriceExclVat": "unitPriceExclVat",
+                        "netAmount": "netAmount",
+                        "vatAmount": "vatAmount",
+                        "vatClassifierCode": "x",
+                        "vatRatePercent": "vatRatePercent"
+                      },
+                      {
+                        "description": "x",
+                        "unit": "x",
+                        "quantity": "quantity",
+                        "unitPriceExclVat": "unitPriceExclVat",
+                        "netAmount": "netAmount",
+                        "vatAmount": "vatAmount",
+                        "vatClassifierCode": "x",
+                        "vatRatePercent": "vatRatePercent"
+                      }
+                    ]
+                  },
                   "issuedByName": "issuedByName",
                   "issuedByTitle": "issuedByTitle",
                   "receivedByName": "receivedByName",
@@ -4794,6 +5130,30 @@ import Api
             seriesLabel: Nullable<String>.value("seriesLabel"),
             discountPercent: "discountPercent",
             orderNumber: Nullable<String>.value("orderNumber"),
+            advanceOrder: Nullable<InvoicesReverseSalesResponseAdvanceOrder>.value(InvoicesReverseSalesResponseAdvanceOrder(
+                lines: [
+                    InvoicesReverseSalesResponseAdvanceOrderLinesItem(
+                        description: "x",
+                        unit: Optional("x"),
+                        quantity: Optional("quantity"),
+                        unitPriceExclVat: Optional("unitPriceExclVat"),
+                        netAmount: "netAmount",
+                        vatAmount: "vatAmount",
+                        vatClassifierCode: Optional("x"),
+                        vatRatePercent: Optional("vatRatePercent")
+                    ),
+                    InvoicesReverseSalesResponseAdvanceOrderLinesItem(
+                        description: "x",
+                        unit: Optional("x"),
+                        quantity: Optional("quantity"),
+                        unitPriceExclVat: Optional("unitPriceExclVat"),
+                        netAmount: "netAmount",
+                        vatAmount: "vatAmount",
+                        vatClassifierCode: Optional("x"),
+                        vatRatePercent: Optional("vatRatePercent")
+                    )
+                ]
+            )),
             issuedByName: Nullable<String>.value("issuedByName"),
             issuedByTitle: Nullable<String>.value("issuedByTitle"),
             receivedByName: Nullable<String>.value("receivedByName"),
@@ -5017,6 +5377,18 @@ import Api
                   "seriesLabel": "seriesLabel",
                   "discountPercent": "discountPercent",
                   "orderNumber": "orderNumber",
+                  "advanceOrder": {
+                    "lines": [
+                      {
+                        "description": "description",
+                        "quantity": "121.0000",
+                        "unitPriceExclVat": "121.0000",
+                        "netAmount": "121.00",
+                        "vatAmount": "121.00",
+                        "vatRatePercent": "121.00"
+                      }
+                    ]
+                  },
                   "issuedByName": "issuedByName",
                   "issuedByTitle": "issuedByTitle",
                   "receivedByName": "receivedByName",
@@ -5183,6 +5555,18 @@ import Api
             seriesLabel: Nullable<String>.value("seriesLabel"),
             discountPercent: "discountPercent",
             orderNumber: Nullable<String>.value("orderNumber"),
+            advanceOrder: Nullable<InvoicesLockSalesResponseAdvanceOrder>.value(InvoicesLockSalesResponseAdvanceOrder(
+                lines: [
+                    InvoicesLockSalesResponseAdvanceOrderLinesItem(
+                        description: "description",
+                        quantity: Optional("121.0000"),
+                        unitPriceExclVat: Optional("121.0000"),
+                        netAmount: "121.00",
+                        vatAmount: "121.00",
+                        vatRatePercent: Optional("121.00")
+                    )
+                ]
+            )),
             issuedByName: Nullable<String>.value("issuedByName"),
             issuedByTitle: Nullable<String>.value("issuedByTitle"),
             receivedByName: Nullable<String>.value("receivedByName"),
@@ -5353,6 +5737,30 @@ import Api
                   "seriesLabel": "seriesLabel",
                   "discountPercent": "discountPercent",
                   "orderNumber": "orderNumber",
+                  "advanceOrder": {
+                    "lines": [
+                      {
+                        "description": "x",
+                        "unit": "x",
+                        "quantity": "quantity",
+                        "unitPriceExclVat": "unitPriceExclVat",
+                        "netAmount": "netAmount",
+                        "vatAmount": "vatAmount",
+                        "vatClassifierCode": "x",
+                        "vatRatePercent": "vatRatePercent"
+                      },
+                      {
+                        "description": "x",
+                        "unit": "x",
+                        "quantity": "quantity",
+                        "unitPriceExclVat": "unitPriceExclVat",
+                        "netAmount": "netAmount",
+                        "vatAmount": "vatAmount",
+                        "vatClassifierCode": "x",
+                        "vatRatePercent": "vatRatePercent"
+                      }
+                    ]
+                  },
                   "issuedByName": "issuedByName",
                   "issuedByTitle": "issuedByTitle",
                   "receivedByName": "receivedByName",
@@ -5569,6 +5977,30 @@ import Api
             seriesLabel: Nullable<String>.value("seriesLabel"),
             discountPercent: "discountPercent",
             orderNumber: Nullable<String>.value("orderNumber"),
+            advanceOrder: Nullable<InvoicesLockSalesResponseAdvanceOrder>.value(InvoicesLockSalesResponseAdvanceOrder(
+                lines: [
+                    InvoicesLockSalesResponseAdvanceOrderLinesItem(
+                        description: "x",
+                        unit: Optional("x"),
+                        quantity: Optional("quantity"),
+                        unitPriceExclVat: Optional("unitPriceExclVat"),
+                        netAmount: "netAmount",
+                        vatAmount: "vatAmount",
+                        vatClassifierCode: Optional("x"),
+                        vatRatePercent: Optional("vatRatePercent")
+                    ),
+                    InvoicesLockSalesResponseAdvanceOrderLinesItem(
+                        description: "x",
+                        unit: Optional("x"),
+                        quantity: Optional("quantity"),
+                        unitPriceExclVat: Optional("unitPriceExclVat"),
+                        netAmount: "netAmount",
+                        vatAmount: "vatAmount",
+                        vatClassifierCode: Optional("x"),
+                        vatRatePercent: Optional("vatRatePercent")
+                    )
+                ]
+            )),
             issuedByName: Nullable<String>.value("issuedByName"),
             issuedByTitle: Nullable<String>.value("issuedByTitle"),
             receivedByName: Nullable<String>.value("receivedByName"),
@@ -5789,6 +6221,18 @@ import Api
                   "seriesLabel": "seriesLabel",
                   "discountPercent": "discountPercent",
                   "orderNumber": "orderNumber",
+                  "advanceOrder": {
+                    "lines": [
+                      {
+                        "description": "description",
+                        "quantity": "121.0000",
+                        "unitPriceExclVat": "121.0000",
+                        "netAmount": "121.00",
+                        "vatAmount": "121.00",
+                        "vatRatePercent": "121.00"
+                      }
+                    ]
+                  },
                   "issuedByName": "issuedByName",
                   "issuedByTitle": "issuedByTitle",
                   "receivedByName": "receivedByName",
@@ -5955,6 +6399,18 @@ import Api
             seriesLabel: Nullable<String>.value("seriesLabel"),
             discountPercent: "discountPercent",
             orderNumber: Nullable<String>.value("orderNumber"),
+            advanceOrder: Nullable<InvoicesUnlockSalesResponseAdvanceOrder>.value(InvoicesUnlockSalesResponseAdvanceOrder(
+                lines: [
+                    InvoicesUnlockSalesResponseAdvanceOrderLinesItem(
+                        description: "description",
+                        quantity: Optional("121.0000"),
+                        unitPriceExclVat: Optional("121.0000"),
+                        netAmount: "121.00",
+                        vatAmount: "121.00",
+                        vatRatePercent: Optional("121.00")
+                    )
+                ]
+            )),
             issuedByName: Nullable<String>.value("issuedByName"),
             issuedByTitle: Nullable<String>.value("issuedByTitle"),
             receivedByName: Nullable<String>.value("receivedByName"),
@@ -6125,6 +6581,30 @@ import Api
                   "seriesLabel": "seriesLabel",
                   "discountPercent": "discountPercent",
                   "orderNumber": "orderNumber",
+                  "advanceOrder": {
+                    "lines": [
+                      {
+                        "description": "x",
+                        "unit": "x",
+                        "quantity": "quantity",
+                        "unitPriceExclVat": "unitPriceExclVat",
+                        "netAmount": "netAmount",
+                        "vatAmount": "vatAmount",
+                        "vatClassifierCode": "x",
+                        "vatRatePercent": "vatRatePercent"
+                      },
+                      {
+                        "description": "x",
+                        "unit": "x",
+                        "quantity": "quantity",
+                        "unitPriceExclVat": "unitPriceExclVat",
+                        "netAmount": "netAmount",
+                        "vatAmount": "vatAmount",
+                        "vatClassifierCode": "x",
+                        "vatRatePercent": "vatRatePercent"
+                      }
+                    ]
+                  },
                   "issuedByName": "issuedByName",
                   "issuedByTitle": "issuedByTitle",
                   "receivedByName": "receivedByName",
@@ -6341,6 +6821,30 @@ import Api
             seriesLabel: Nullable<String>.value("seriesLabel"),
             discountPercent: "discountPercent",
             orderNumber: Nullable<String>.value("orderNumber"),
+            advanceOrder: Nullable<InvoicesUnlockSalesResponseAdvanceOrder>.value(InvoicesUnlockSalesResponseAdvanceOrder(
+                lines: [
+                    InvoicesUnlockSalesResponseAdvanceOrderLinesItem(
+                        description: "x",
+                        unit: Optional("x"),
+                        quantity: Optional("quantity"),
+                        unitPriceExclVat: Optional("unitPriceExclVat"),
+                        netAmount: "netAmount",
+                        vatAmount: "vatAmount",
+                        vatClassifierCode: Optional("x"),
+                        vatRatePercent: Optional("vatRatePercent")
+                    ),
+                    InvoicesUnlockSalesResponseAdvanceOrderLinesItem(
+                        description: "x",
+                        unit: Optional("x"),
+                        quantity: Optional("quantity"),
+                        unitPriceExclVat: Optional("unitPriceExclVat"),
+                        netAmount: "netAmount",
+                        vatAmount: "vatAmount",
+                        vatClassifierCode: Optional("x"),
+                        vatRatePercent: Optional("vatRatePercent")
+                    )
+                ]
+            )),
             issuedByName: Nullable<String>.value("issuedByName"),
             issuedByTitle: Nullable<String>.value("issuedByTitle"),
             receivedByName: Nullable<String>.value("receivedByName"),
@@ -6905,6 +7409,18 @@ import Api
                   "seriesLabel": "seriesLabel",
                   "discountPercent": "discountPercent",
                   "orderNumber": "orderNumber",
+                  "advanceOrder": {
+                    "lines": [
+                      {
+                        "description": "description",
+                        "quantity": "121.0000",
+                        "unitPriceExclVat": "121.0000",
+                        "netAmount": "121.00",
+                        "vatAmount": "121.00",
+                        "vatRatePercent": "121.00"
+                      }
+                    ]
+                  },
                   "issuedByName": "issuedByName",
                   "issuedByTitle": "issuedByTitle",
                   "receivedByName": "receivedByName",
@@ -7071,6 +7587,18 @@ import Api
             seriesLabel: Nullable<String>.value("seriesLabel"),
             discountPercent: "discountPercent",
             orderNumber: Nullable<String>.value("orderNumber"),
+            advanceOrder: Nullable<InvoicesApplyAdvanceSalesResponseAdvanceOrder>.value(InvoicesApplyAdvanceSalesResponseAdvanceOrder(
+                lines: [
+                    InvoicesApplyAdvanceSalesResponseAdvanceOrderLinesItem(
+                        description: "description",
+                        quantity: Optional("121.0000"),
+                        unitPriceExclVat: Optional("121.0000"),
+                        netAmount: "121.00",
+                        vatAmount: "121.00",
+                        vatRatePercent: Optional("121.00")
+                    )
+                ]
+            )),
             issuedByName: Nullable<String>.value("issuedByName"),
             issuedByTitle: Nullable<String>.value("issuedByTitle"),
             receivedByName: Nullable<String>.value("receivedByName"),
@@ -7244,6 +7772,30 @@ import Api
                   "seriesLabel": "seriesLabel",
                   "discountPercent": "discountPercent",
                   "orderNumber": "orderNumber",
+                  "advanceOrder": {
+                    "lines": [
+                      {
+                        "description": "x",
+                        "unit": "x",
+                        "quantity": "quantity",
+                        "unitPriceExclVat": "unitPriceExclVat",
+                        "netAmount": "netAmount",
+                        "vatAmount": "vatAmount",
+                        "vatClassifierCode": "x",
+                        "vatRatePercent": "vatRatePercent"
+                      },
+                      {
+                        "description": "x",
+                        "unit": "x",
+                        "quantity": "quantity",
+                        "unitPriceExclVat": "unitPriceExclVat",
+                        "netAmount": "netAmount",
+                        "vatAmount": "vatAmount",
+                        "vatClassifierCode": "x",
+                        "vatRatePercent": "vatRatePercent"
+                      }
+                    ]
+                  },
                   "issuedByName": "issuedByName",
                   "issuedByTitle": "issuedByTitle",
                   "receivedByName": "receivedByName",
@@ -7460,6 +8012,30 @@ import Api
             seriesLabel: Nullable<String>.value("seriesLabel"),
             discountPercent: "discountPercent",
             orderNumber: Nullable<String>.value("orderNumber"),
+            advanceOrder: Nullable<InvoicesApplyAdvanceSalesResponseAdvanceOrder>.value(InvoicesApplyAdvanceSalesResponseAdvanceOrder(
+                lines: [
+                    InvoicesApplyAdvanceSalesResponseAdvanceOrderLinesItem(
+                        description: "x",
+                        unit: Optional("x"),
+                        quantity: Optional("quantity"),
+                        unitPriceExclVat: Optional("unitPriceExclVat"),
+                        netAmount: "netAmount",
+                        vatAmount: "vatAmount",
+                        vatClassifierCode: Optional("x"),
+                        vatRatePercent: Optional("vatRatePercent")
+                    ),
+                    InvoicesApplyAdvanceSalesResponseAdvanceOrderLinesItem(
+                        description: "x",
+                        unit: Optional("x"),
+                        quantity: Optional("quantity"),
+                        unitPriceExclVat: Optional("unitPriceExclVat"),
+                        netAmount: "netAmount",
+                        vatAmount: "vatAmount",
+                        vatClassifierCode: Optional("x"),
+                        vatRatePercent: Optional("vatRatePercent")
+                    )
+                ]
+            )),
             issuedByName: Nullable<String>.value("issuedByName"),
             issuedByTitle: Nullable<String>.value("issuedByTitle"),
             receivedByName: Nullable<String>.value("receivedByName"),
@@ -7679,6 +8255,18 @@ import Api
                       "seriesLabel": "seriesLabel",
                       "discountPercent": "discountPercent",
                       "orderNumber": "orderNumber",
+                      "advanceOrder": {
+                        "lines": [
+                          {
+                            "description": "description",
+                            "quantity": "121.0000",
+                            "unitPriceExclVat": "121.0000",
+                            "netAmount": "121.00",
+                            "vatAmount": "121.00",
+                            "vatRatePercent": "121.00"
+                          }
+                        ]
+                      },
                       "issuedByName": "issuedByName",
                       "issuedByTitle": "issuedByTitle",
                       "receivedByName": "receivedByName",
@@ -7779,6 +8367,18 @@ import Api
                     seriesLabel: Nullable<String>.value("seriesLabel"),
                     discountPercent: "discountPercent",
                     orderNumber: Nullable<String>.value("orderNumber"),
+                    advanceOrder: Nullable<InvoicesListSalesResponseRowsItemAdvanceOrder>.value(InvoicesListSalesResponseRowsItemAdvanceOrder(
+                        lines: [
+                            InvoicesListSalesResponseRowsItemAdvanceOrderLinesItem(
+                                description: "description",
+                                quantity: Optional("121.0000"),
+                                unitPriceExclVat: Optional("121.0000"),
+                                netAmount: "121.00",
+                                vatAmount: "121.00",
+                                vatRatePercent: Optional("121.00")
+                            )
+                        ]
+                    )),
                     issuedByName: Nullable<String>.value("issuedByName"),
                     issuedByTitle: Nullable<String>.value("issuedByTitle"),
                     receivedByName: Nullable<String>.value("receivedByName"),
@@ -7887,6 +8487,30 @@ import Api
                       "seriesLabel": "seriesLabel",
                       "discountPercent": "discountPercent",
                       "orderNumber": "orderNumber",
+                      "advanceOrder": {
+                        "lines": [
+                          {
+                            "description": "x",
+                            "unit": "x",
+                            "quantity": "quantity",
+                            "unitPriceExclVat": "unitPriceExclVat",
+                            "netAmount": "netAmount",
+                            "vatAmount": "vatAmount",
+                            "vatClassifierCode": "x",
+                            "vatRatePercent": "vatRatePercent"
+                          },
+                          {
+                            "description": "x",
+                            "unit": "x",
+                            "quantity": "quantity",
+                            "unitPriceExclVat": "unitPriceExclVat",
+                            "netAmount": "netAmount",
+                            "vatAmount": "vatAmount",
+                            "vatClassifierCode": "x",
+                            "vatRatePercent": "vatRatePercent"
+                          }
+                        ]
+                      },
                       "issuedByName": "issuedByName",
                       "issuedByTitle": "issuedByTitle",
                       "receivedByName": "receivedByName",
@@ -7968,6 +8592,30 @@ import Api
                       "seriesLabel": "seriesLabel",
                       "discountPercent": "discountPercent",
                       "orderNumber": "orderNumber",
+                      "advanceOrder": {
+                        "lines": [
+                          {
+                            "description": "x",
+                            "unit": "x",
+                            "quantity": "quantity",
+                            "unitPriceExclVat": "unitPriceExclVat",
+                            "netAmount": "netAmount",
+                            "vatAmount": "vatAmount",
+                            "vatClassifierCode": "x",
+                            "vatRatePercent": "vatRatePercent"
+                          },
+                          {
+                            "description": "x",
+                            "unit": "x",
+                            "quantity": "quantity",
+                            "unitPriceExclVat": "unitPriceExclVat",
+                            "netAmount": "netAmount",
+                            "vatAmount": "vatAmount",
+                            "vatClassifierCode": "x",
+                            "vatRatePercent": "vatRatePercent"
+                          }
+                        ]
+                      },
                       "issuedByName": "issuedByName",
                       "issuedByTitle": "issuedByTitle",
                       "receivedByName": "receivedByName",
@@ -8072,6 +8720,30 @@ import Api
                     seriesLabel: Nullable<String>.value("seriesLabel"),
                     discountPercent: "discountPercent",
                     orderNumber: Nullable<String>.value("orderNumber"),
+                    advanceOrder: Nullable<InvoicesListSalesResponseRowsItemAdvanceOrder>.value(InvoicesListSalesResponseRowsItemAdvanceOrder(
+                        lines: [
+                            InvoicesListSalesResponseRowsItemAdvanceOrderLinesItem(
+                                description: "x",
+                                unit: Optional("x"),
+                                quantity: Optional("quantity"),
+                                unitPriceExclVat: Optional("unitPriceExclVat"),
+                                netAmount: "netAmount",
+                                vatAmount: "vatAmount",
+                                vatClassifierCode: Optional("x"),
+                                vatRatePercent: Optional("vatRatePercent")
+                            ),
+                            InvoicesListSalesResponseRowsItemAdvanceOrderLinesItem(
+                                description: "x",
+                                unit: Optional("x"),
+                                quantity: Optional("quantity"),
+                                unitPriceExclVat: Optional("unitPriceExclVat"),
+                                netAmount: "netAmount",
+                                vatAmount: "vatAmount",
+                                vatClassifierCode: Optional("x"),
+                                vatRatePercent: Optional("vatRatePercent")
+                            )
+                        ]
+                    )),
                     issuedByName: Nullable<String>.value("issuedByName"),
                     issuedByTitle: Nullable<String>.value("issuedByTitle"),
                     receivedByName: Nullable<String>.value("receivedByName"),
@@ -8153,6 +8825,30 @@ import Api
                     seriesLabel: Nullable<String>.value("seriesLabel"),
                     discountPercent: "discountPercent",
                     orderNumber: Nullable<String>.value("orderNumber"),
+                    advanceOrder: Nullable<InvoicesListSalesResponseRowsItemAdvanceOrder>.value(InvoicesListSalesResponseRowsItemAdvanceOrder(
+                        lines: [
+                            InvoicesListSalesResponseRowsItemAdvanceOrderLinesItem(
+                                description: "x",
+                                unit: Optional("x"),
+                                quantity: Optional("quantity"),
+                                unitPriceExclVat: Optional("unitPriceExclVat"),
+                                netAmount: "netAmount",
+                                vatAmount: "vatAmount",
+                                vatClassifierCode: Optional("x"),
+                                vatRatePercent: Optional("vatRatePercent")
+                            ),
+                            InvoicesListSalesResponseRowsItemAdvanceOrderLinesItem(
+                                description: "x",
+                                unit: Optional("x"),
+                                quantity: Optional("quantity"),
+                                unitPriceExclVat: Optional("unitPriceExclVat"),
+                                netAmount: "netAmount",
+                                vatAmount: "vatAmount",
+                                vatClassifierCode: Optional("x"),
+                                vatRatePercent: Optional("vatRatePercent")
+                            )
+                        ]
+                    )),
                     issuedByName: Nullable<String>.value("issuedByName"),
                     issuedByTitle: Nullable<String>.value("issuedByTitle"),
                     receivedByName: Nullable<String>.value("receivedByName"),

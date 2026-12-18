@@ -371,7 +371,7 @@ public final class DeclarationsClient: Sendable {
         )
     }
 
-    /// Generate the Polish JPK_V7M(3) file (VAT declaration with evidence) for a month, per the MF schema in force since February 2026. Amounts must already be in PLN; rows are marked BFK until a KSeF integration supplies invoice numbers. Review the warnings before submitting via e-dokumenty.mf.gov.pl.
+    /// Generate the Polish JPK_V7M(3) file (VAT declaration with evidence) for a month, per the MF schema in force since February 2026. Amounts must already be in PLN; a row carries the KSeF number stored on its invoice (NrKSeF) and is marked BFK when the invoice has none. Review the warnings before submitting via e-dokumenty.mf.gov.pl.
     ///
     /// - Parameter requestOptions: Additional options for configuring the request, such as custom headers or timeout settings.
     public func plJpkV7MGenerate(request: Requests.PlJpkV7MGenerateDeclarationsRequest, requestOptions: RequestOptions? = nil) async throws -> PlJpkV7MGenerateDeclarationsResponse {
@@ -433,6 +433,19 @@ public final class DeclarationsClient: Sendable {
             body: request,
             requestOptions: requestOptions,
             responseType: PlKsefReceivedFetchDeclarationsResponse.self
+        )
+    }
+
+    /// Run one step of the download of the invoices KSeF holds for this company as the buyer: a finished export package is read and each invoice in it is stored as a capture (`capture/documents/list`, provider `ksef`) with its draft and the matched supplier, or its KSeF number is written onto the registered purchase invoice of the same supplier and document number; then the next export is started from where the last one ended. `state` is `started` or `pending` while KSeF builds the package (call again later) and `done` when a package was read. The same step runs on a schedule for every company whose KSeF settings use the direct transport. The first run starts at the moment it runs; `from` starts the download at an earlier moment, at most 100 days back. Emits `document_capture.ksef_received` for each stored invoice. Answers 422 when KSeF is not set up with the direct transport.
+    ///
+    /// - Parameter requestOptions: Additional options for configuring the request, such as custom headers or timeout settings.
+    public func plKsefReceivedSync(request: Requests.PlKsefReceivedSyncDeclarationsRequest, requestOptions: RequestOptions? = nil) async throws -> PlKsefReceivedSyncDeclarationsResponse {
+        return try await httpClient.performRequest(
+            method: .post,
+            path: "/v1/declarations/pl/ksef/received/sync",
+            body: request,
+            requestOptions: requestOptions,
+            responseType: PlKsefReceivedSyncDeclarationsResponse.self
         )
     }
 

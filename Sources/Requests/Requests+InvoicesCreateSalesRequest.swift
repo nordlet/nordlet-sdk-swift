@@ -43,6 +43,8 @@ extension Requests {
         public let salesTaxJurisdiction: String?
         /// Where the goods or services are delivered, when not at the customer's address; it decides the state of the sales tax when `salesTaxJurisdiction` is not given.
         public let deliveryAddress: InvoicesCreateSalesRequestDeliveryAddress?
+        /// The order or contract an advance invoice is paid for: each line with the name of the goods or services, its net value and VAT, and the VAT type or rate, in the currency of the advance invoice. The Polish KSeF FA(3) file of an advance invoice writes it as the Zamowienie element (VAT Act art. 106f ust. 1 pkt 4). Only on an advance invoice (422).
+        public let advanceOrder: InvoicesCreateSalesRequestAdvanceOrder?
         public let lines: [InvoicesCreateSalesRequestLinesItem]
         /// Additional properties that are not explicitly defined in the schema
         public let additionalProperties: [String: JSONValue]
@@ -81,6 +83,7 @@ extension Requests {
             salesTaxPercent: String? = nil,
             salesTaxJurisdiction: String? = nil,
             deliveryAddress: InvoicesCreateSalesRequestDeliveryAddress? = nil,
+            advanceOrder: InvoicesCreateSalesRequestAdvanceOrder? = nil,
             lines: [InvoicesCreateSalesRequestLinesItem],
             additionalProperties: [String: JSONValue] = .init()
         ) {
@@ -117,6 +120,7 @@ extension Requests {
             self.salesTaxPercent = salesTaxPercent
             self.salesTaxJurisdiction = salesTaxJurisdiction
             self.deliveryAddress = deliveryAddress
+            self.advanceOrder = advanceOrder
             self.lines = lines
             self.additionalProperties = additionalProperties
         }
@@ -156,6 +160,7 @@ extension Requests {
             self.salesTaxPercent = try container.decodeIfPresent(String.self, forKey: .salesTaxPercent)
             self.salesTaxJurisdiction = try container.decodeIfPresent(String.self, forKey: .salesTaxJurisdiction)
             self.deliveryAddress = try container.decodeIfPresent(InvoicesCreateSalesRequestDeliveryAddress.self, forKey: .deliveryAddress)
+            self.advanceOrder = try container.decodeIfPresent(InvoicesCreateSalesRequestAdvanceOrder.self, forKey: .advanceOrder)
             self.lines = try container.decode([InvoicesCreateSalesRequestLinesItem].self, forKey: .lines)
             self.additionalProperties = try decoder.decodeAdditionalProperties(using: CodingKeys.self)
         }
@@ -196,6 +201,7 @@ extension Requests {
             try container.encodeIfPresent(self.salesTaxPercent, forKey: .salesTaxPercent)
             try container.encodeIfPresent(self.salesTaxJurisdiction, forKey: .salesTaxJurisdiction)
             try container.encodeIfPresent(self.deliveryAddress, forKey: .deliveryAddress)
+            try container.encodeIfPresent(self.advanceOrder, forKey: .advanceOrder)
             try container.encode(self.lines, forKey: .lines)
         }
 
@@ -234,6 +240,7 @@ extension Requests {
             case salesTaxPercent
             case salesTaxJurisdiction
             case deliveryAddress
+            case advanceOrder
             case lines
         }
     }
